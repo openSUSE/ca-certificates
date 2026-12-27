@@ -58,6 +58,9 @@ Recommends:     ca-certificates-mozilla
 # created by C code.
 Obsoletes:      java-ca-certificates = 1
 Provides:       java-ca-certificates = %{version}-%{release}
+# The compat symlink now exists here
+Obsoletes:      ca-certificates-steamtricks
+Provides:       ca-certificates-steamtricks
 BuildArch:      noarch
 
 %description
